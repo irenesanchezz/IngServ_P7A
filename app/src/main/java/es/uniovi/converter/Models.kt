@@ -21,6 +21,11 @@ data class ExchangeRateResponse(
     val rates: Rates
 )
 
+data class ExchangeRateInfo(
+    val rate: Double,
+    val date: String
+)
+
 interface ExchangeRateApi {
     @GET("latest")
     suspend fun convert(
